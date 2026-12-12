@@ -142,10 +142,17 @@ ICON_LICENSE = (_SVG_OPEN + '<circle cx="12" cy="12" r="9"/>'
 
 # 消歧义提示栏图标：本地手绘的弯曲箭号（形制参照维基百科提示栏箭号），
 # 不取自任何图标库，无外部出处；如需换用有出处的图标，替换此处的 path 即可。
-ICON_DAB = ('<svg class="hatnote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-            'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-            '<path d="M4 20c0-8.5 5-13 14-13"/>'
-            '<path d="m13 3 5 4-5 4"/></svg>')
+# 几何路径逐字取自 Wikimedia Commons 的 File:Disambig.svg（公有领域，作者 Stephan Baum；
+# https://commons.wikimedia.org/wiki/File:Disambig.svg ，原文件 230×183，蓝红双色）。
+# 此处只把填充与描边改为 currentColor，使其随深浅主题变色，路径数据未改。
+ICON_DAB = ('<svg class="hatnote-icon" viewBox="0 0 230 183" aria-hidden="true">'
+            '<g fill="currentColor">'
+            '<rect x="17" y="78" width="165" height="34"/>'
+            '<path d="M 59 95 A 27 27 0 1 1 5,95 A 27 27 0 1 1 59 95 z"/>'
+            '<path d="M 181,53 L 225,29 L 181,5 L 181,53 z"/></g>'
+            '<g fill="none" stroke="currentColor" stroke-width="34">'
+            '<path d="M 17,95 C 140,95 42,161 182,161"/>'
+            '<path d="M 182,29 C 42,29 140,95 17,95"/></g></svg>')
 
 # 消歧义页页脚固定提示，措辞同维基百科消歧义模板。
 DAB_FOOTER = ('<div class="hatnote hatnote-dab" role="note">' + ICON_DAB

@@ -518,17 +518,17 @@ table.wikitable th { text-align: center; }
 .hatnote {
   position: relative;
   margin: 12px 0 16px;
-  padding: 2px 0 2px 36px;
+  padding: 2px 0 2px 40px;
   color: var(--wp-muted);
   font-size: 14px;
   line-height: 1.75;
 }
 .hatnote-icon {
   position: absolute;
-  left: 4px;
-  top: 4px;
-  width: 22px;
-  height: 22px;
+  left: 2px;
+  top: 5px;
+  width: 30px;
+  height: auto;
   color: var(--wp-faint);
 }
 .hatnote a { color: var(--wp-link); }
