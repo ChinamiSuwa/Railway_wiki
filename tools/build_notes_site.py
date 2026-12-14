@@ -486,7 +486,19 @@ def page_inner(title, meta, body, here, targets, related):
         if snippet.is_file():
             frag = snippet.read_text(encoding="utf-8")
             marker = '<h2 id="历史">历史</h2>'
-            article_inner = article_inner.replace(marker, frag + marker, 1) if marker in article_inner else frag + article_inner
+            if marker in article_inner:
+                article_inner = article_inner.replace(marker, frag + marker, 1)
+            elif '<h2 id="接入线路">接入线路</h2>' in article_inner:
+                # 无「历史」节时，片段放在「接入线路」一节的末尾（下一个二级标题之前）。
+                head = '<h2 id="接入线路">接入线路</h2>'
+                pos = article_inner.index(head) + len(head)
+                nxt = article_inner.find('<h2 ', pos)
+                if nxt < 0:
+                    article_inner = article_inner + frag
+                else:
+                    article_inner = article_inner[:nxt] + frag + article_inner[nxt:]
+            else:
+                article_inner = frag + article_inner
     return (
         '<div class="mw-title-row">'
         f'<h1 class="firstHeading" id="firstHeading">{escape(title)}</h1>'
