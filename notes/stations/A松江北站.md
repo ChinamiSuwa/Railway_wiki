@@ -3,7 +3,7 @@ type: station
 id: 32090
 name: ^松江北
 telecode: ^SAH
-pinyin_abbr: sji
+pinyin_abbr: sjb
 station_grade: 三等
 status: 已关闭
 build_year: 1908
