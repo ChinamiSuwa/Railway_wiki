@@ -63,6 +63,9 @@ EXTRA_CSS = """
 .yard-use{color:var(--wp-text)}
 .yard-platrow td{padding:3px 8px 7px}
 .yard-platbox{border:2px solid var(--wp-text);min-height:30px;display:flex;align-items:center;justify-content:center;font-size:13px}
+.yard-sym td{width:25%}
+.yard-sym td:nth-child(3){border-left:1px solid var(--wp-border)}
+.yard-r{text-align:right}
 """
 
 # 不发布到 HTML 的二级章节：内部考据临时区与参考文献列表。
