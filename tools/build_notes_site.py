@@ -61,7 +61,7 @@ EXTRA_CSS = """
 .yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
 .yard-no{width:88px;color:var(--wp-muted);white-space:nowrap}
 .yard-use{color:var(--wp-text)}
-.yard-platrow td{padding:6px 8px;vertical-align:middle}
+.yard-platrow td{padding:6px 8px;vertical-align:middle;border:0}
 .yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:13px}
 .yard-table td:nth-child(3){border-left:1px solid var(--wp-border)}
 .yard-inset{border-bottom:0}
