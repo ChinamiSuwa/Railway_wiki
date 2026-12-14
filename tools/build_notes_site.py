@@ -59,7 +59,8 @@ EXTRA_CSS = """
 .yard-table{width:600px;max-width:none;border-collapse:collapse;font-size:13px;margin:10px auto 16px}
 .yard-table td{border:0;padding:9px 8px;vertical-align:middle;text-align:center}
 .yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
-.yard-house td{text-align:center;font-size:15px}
+.yard-house td{text-align:center}
+.yard-house strong{font-size:20px}
 .yard-no{width:88px;color:var(--wp-muted);white-space:nowrap}
 .yard-num{display:inline-block;width:1.2em;text-align:center}
 .yard-use{color:var(--wp-text)}
