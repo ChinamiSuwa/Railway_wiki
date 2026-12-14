@@ -128,8 +128,15 @@ def admin_division(address):
             return city_prefix() + county
         return city_prefix()
     if county:
-        # 地级市/自治州/地区/盟在县级单元前省略；自治县用简称；乡镇档补镇名。
-        return prov + _short_autonomous_county(county) + (town or "")
+        # 县级单元前省略地级市/自治州/地区/盟（一多 2026-12-14 口径：县一级前不写地级市）。
+        # 县城驻地镇与县同名时省略镇名：长宁县长宁镇 → 四川省长宁县。
+        cname = _short_autonomous_county(county)
+        if town:
+            stem = re.sub(r"(县|区|市)$", "", cname)
+            tname = re.sub(r"(镇|乡|苏木)$", "", town)
+            if tname != stem:
+                return prov + cname + town
+        return prov + cname
     return city_prefix()
 
 
@@ -200,9 +207,6 @@ def render(title, meta, body):
         groups.append(("信息代码", codes))
 
     other = []
-    addr = present(meta, "address")
-    if addr:
-        other.append(("地址", escape(addr)))
     pc = _postcode(body)
     if pc:
         other.append(("邮编", escape(pc)))
