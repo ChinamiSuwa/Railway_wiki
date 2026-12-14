@@ -56,7 +56,7 @@ EXTRA_CSS = """
 .ij-section .ibadj-dir{font-size:12px;}
 .ij-section .placeholder{visibility:hidden;}
 /* 站场示意图：正文 {{站场示意}} 处注入 tools/article_snippets/<id>.yard.html */
-.yard-wrap{width:600px;margin:10px auto 16px;border:0.5px solid #000;padding:5px}
+.yard-wrap{width:600px;margin:10px auto 16px;border:0.5px solid #000;padding:10px}
 .yard-table{width:100%;max-width:none;border-collapse:collapse;font-size:13px;margin:0}
 .yard-table td{border:0;padding:9px 8px;vertical-align:middle;text-align:center}
 .yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
