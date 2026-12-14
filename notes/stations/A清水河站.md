@@ -3,7 +3,7 @@ type: station
 id: 54392
 name: ^清水河
 telecode: ^QHT
-pinyin_abbr: 
+pinyin_abbr: qsh
 station_grade: 四等
 status: 已关闭
 build_year: 1927

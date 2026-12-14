@@ -3,7 +3,7 @@ type: station
 id: 14711
 name: ^那林桃亥
 telecode: ^NLC
-pinyin_abbr: 
+pinyin_abbr: nlh
 station_grade: 五等
 status: 已关闭
 build_year: 1989

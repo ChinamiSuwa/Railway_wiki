@@ -3,7 +3,7 @@ type: station
 id: 57134
 name: ^好力套高
 telecode: ^VGD
-pinyin_abbr: 
+pinyin_abbr: hlg
 station_grade: 五等
 status: 已关闭
 build_year: 1981

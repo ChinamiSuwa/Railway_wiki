@@ -3,7 +3,7 @@ type: station
 id: 55091
 name: ^张家堡
 telecode: ^ZBT
-pinyin_abbr: 
+pinyin_abbr: zjp
 station_grade: 四等
 status: 已关闭
 build_year: 1934

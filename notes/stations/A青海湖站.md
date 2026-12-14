@@ -3,7 +3,7 @@ type: station
 id: 43613
 name: ^青海湖
 telecode: ^QOO
-pinyin_abbr: 
+pinyin_abbr: qhh
 station_grade: 五等
 status: 已关闭
 build_year: 1972

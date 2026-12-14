@@ -3,7 +3,7 @@ type: station
 id: 26192
 name: ^王瞳
 telecode: ^WTP
-pinyin_abbr: wt
+pinyin_abbr: wto
 station_grade: 四等
 status: 已关闭
 build_year: 1941

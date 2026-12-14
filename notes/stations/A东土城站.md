@@ -3,7 +3,7 @@ type: station
 id: 14618
 name: ^东土城
 telecode: ^DTC
-pinyin_abbr: 
+pinyin_abbr: dtc
 station_grade: 五等
 status: 已关闭
 build_year: 1957

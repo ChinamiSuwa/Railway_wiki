@@ -3,7 +3,7 @@ type: station
 id: 48564
 name: ^玉溪西
 telecode: ^YXM
-pinyin_abbr: 
+pinyin_abbr: yxx
 station_grade: 三等
 status: 已关闭
 build_year: 1992

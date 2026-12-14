@@ -3,7 +3,7 @@ type: station
 id: 51850
 name: ^兰家屯
 telecode: ^LED
-pinyin_abbr: 
+pinyin_abbr: ljt
 station_grade: 五等
 status: 已关闭
 build_year: NULL

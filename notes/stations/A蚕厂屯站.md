@@ -3,7 +3,7 @@ type: station
 id: 54371
 name: ^蚕厂屯
 telecode: ^CUT
-pinyin_abbr: 
+pinyin_abbr: cct
 station_grade: 四等
 status: 已关闭
 build_year: 1927

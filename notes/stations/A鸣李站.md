@@ -3,7 +3,7 @@ type: station
 id: 26441
 name: ^鸣李
 telecode: ^MLV
-pinyin_abbr: 
+pinyin_abbr: mli
 station_grade: 四等
 status: 已关闭
 build_year: 1907

@@ -3,7 +3,7 @@ type: station
 id: 48185
 name: ^碧鸡关
 telecode: ^BJM
-pinyin_abbr: 
+pinyin_abbr: bjg
 station_grade: NULL
 status: 已关闭
 build_year: 1966

@@ -3,7 +3,7 @@ type: station
 id: 53414
 name: ^五道木
 telecode: ^WMD
-pinyin_abbr: 
+pinyin_abbr: wdm
 station_grade: 四等
 status: 已关闭
 build_year: 1922

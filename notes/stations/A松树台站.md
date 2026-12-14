@@ -3,7 +3,7 @@ type: station
 id: 55169
 name: ^松树台
 telecode: ^IST
-pinyin_abbr: 
+pinyin_abbr: sst
 station_grade: 五等
 status: 已关闭
 build_year: 1939

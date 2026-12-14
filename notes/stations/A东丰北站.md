@@ -3,7 +3,7 @@ type: station
 id: 64295
 name: ^东丰北
 telecode: ^DBL
-pinyin_abbr: 
+pinyin_abbr: dfb
 station_grade: 四等
 status: 已关闭
 build_year: 1927

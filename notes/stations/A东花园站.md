@@ -3,7 +3,7 @@ type: station
 id: 12242
 name: ^东花园
 telecode: ^DNP
-pinyin_abbr: 
+pinyin_abbr: dhy
 station_grade: 四等
 status: 已关闭
 build_year: 1955

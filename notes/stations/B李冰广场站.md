@@ -3,7 +3,7 @@ type: station
 id: 46083
 name: *李冰广场
 telecode: *LEW
-pinyin_abbr: 
+pinyin_abbr: lbc
 station_grade: 四等
 status: 未开业
 build_year: 2013

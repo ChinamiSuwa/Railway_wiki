@@ -3,7 +3,7 @@ type: station
 id: 10004
 name: *亦庄
 telecode: *YUP
-pinyin_abbr: yz
+pinyin_abbr: yzh
 station_grade: NULL
 status: 未开业
 build_year: NULL

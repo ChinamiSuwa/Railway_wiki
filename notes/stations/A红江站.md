@@ -3,7 +3,7 @@ type: station
 id: 48047
 name: ^红江
 telecode: ^HFM
-pinyin_abbr: 
+pinyin_abbr: hji
 station_grade: 四等
 status: 已关闭
 build_year: 1970

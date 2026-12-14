@@ -3,7 +3,7 @@ type: station
 id: 36554
 name: ^龙伯屯
 telecode: ^LOZ
-pinyin_abbr: 
+pinyin_abbr: lbt
 station_grade: 四等
 status: 已关闭
 build_year: 1952

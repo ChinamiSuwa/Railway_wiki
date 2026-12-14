@@ -3,7 +3,7 @@ type: station
 id: 37730
 name: ^呼略
 telecode: ^HEZ
-pinyin_abbr: NULL
+pinyin_abbr: hlu
 station_grade: NULL
 status: 已关闭
 build_year: NULL

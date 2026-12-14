@@ -3,7 +3,7 @@ type: station
 id: 46060
 name: *聚源
 telecode: *IIW
-pinyin_abbr: 
+pinyin_abbr: jyu
 station_grade: 四等
 status: 未开业
 build_year: NULL

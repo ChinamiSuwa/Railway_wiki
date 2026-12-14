@@ -3,7 +3,7 @@ type: station
 id: 48026
 name: ^上格达
 telecode: ^SDM
-pinyin_abbr: 
+pinyin_abbr: sgd
 station_grade: 五等
 status: 已关闭
 build_year: 1970

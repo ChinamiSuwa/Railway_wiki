@@ -3,7 +3,7 @@ type: station
 id: 53285
 name: ^北绕阳
 telecode: ^BYD
-pinyin_abbr: NULL
+pinyin_abbr: bry
 station_grade: NULL
 status: 已关闭
 build_year: NULL

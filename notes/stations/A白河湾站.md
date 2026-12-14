@@ -3,7 +3,7 @@ type: station
 id: 41035
 name: ^白河湾
 telecode: ^BWF
-pinyin_abbr: bhg
+pinyin_abbr: bhw
 station_grade: 五等
 status: 已关闭
 build_year: 2003

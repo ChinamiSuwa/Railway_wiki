@@ -3,7 +3,7 @@ type: station
 id: 46048
 name: *郫县东
 telecode: *PFW
-pinyin_abbr: 
+pinyin_abbr: pxd
 station_grade: 四等
 status: 未开业
 build_year: NULL

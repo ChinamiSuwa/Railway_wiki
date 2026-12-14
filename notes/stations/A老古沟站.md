@@ -3,7 +3,7 @@ type: station
 id: 55106
 name: ^老古沟
 telecode: ^LOT
-pinyin_abbr: 
+pinyin_abbr: lgg
 station_grade: 四等
 status: 已关闭
 build_year: 1907

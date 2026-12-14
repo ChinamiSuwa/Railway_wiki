@@ -3,7 +3,7 @@ type: station
 id: 34162
 name: *涵江北
 telecode: *HCS
-pinyin_abbr: 
+pinyin_abbr: hjb
 station_grade: NULL
 status: 建设中
 build_year: NULL

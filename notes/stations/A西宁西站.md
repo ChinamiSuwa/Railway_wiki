@@ -3,7 +3,7 @@ type: station
 id: 43556
 name: ^西宁西
 telecode: ^XXO
-pinyin_abbr: 
+pinyin_abbr: xnx
 station_grade: 三等
 status: 已关闭
 build_year: 1960

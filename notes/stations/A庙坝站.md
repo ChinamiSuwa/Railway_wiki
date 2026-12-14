@@ -3,7 +3,7 @@ type: station
 id: 35150
 name: ^庙坝
 telecode: ^MGW
-pinyin_abbr: 
+pinyin_abbr: mba
 station_grade: 五等
 status: 已关闭
 build_year: 2006

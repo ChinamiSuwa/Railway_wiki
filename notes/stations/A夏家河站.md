@@ -3,7 +3,7 @@ type: station
 id: 54251
 name: ^夏家河
 telecode: ^XHT
-pinyin_abbr: 
+pinyin_abbr: xjh
 station_grade: 四等
 status: 已关闭
 build_year: 1907

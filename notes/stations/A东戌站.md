@@ -3,7 +3,7 @@ type: station
 id: 21512
 name: ^东戌
 telecode: ^RXP
-pinyin_abbr: dx
+pinyin_abbr: dxu
 station_grade: 四等
 status: 已关闭
 build_year: 1971

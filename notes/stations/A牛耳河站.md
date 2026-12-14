@@ -3,7 +3,7 @@ type: station
 id: 58391
 name: ^牛耳河
 telecode: ^NRX
-pinyin_abbr: 
+pinyin_abbr: neh
 station_grade: NULL
 status: 已关闭
 build_year: 1966

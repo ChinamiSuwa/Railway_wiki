@@ -3,7 +3,7 @@ type: station
 id: 55247
 name: ^天桥
 telecode: ^VQT
-pinyin_abbr: 
+pinyin_abbr: tqi
 station_grade: NULL
 status: 已关闭
 build_year: 1943

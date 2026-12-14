@@ -3,7 +3,7 @@ type: station
 id: 52338
 name: ^侯杖子
 telecode: ^HZD
-pinyin_abbr: 
+pinyin_abbr: hzz
 station_grade: 五等
 status: 已关闭
 build_year: 1935
