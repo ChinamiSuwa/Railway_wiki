@@ -63,7 +63,7 @@ EXTRA_CSS = """
 .yard-house td{position:relative}
 .yard-corner{position:absolute;left:8px;top:6px;font-size:13px;color:var(--wp-muted)}
 .yard-house strong{font-size:20px;color:var(--wp-text)}
-.yard-house-main,.yard-area{text-align:center}
+.yard-house-box{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
 .yard-area{font-size:15px;color:var(--wp-text)}
 .yard-no{width:88px;color:var(--wp-muted);white-space:nowrap}
 .yard-num{display:inline-block;width:1.2em;text-align:center}
