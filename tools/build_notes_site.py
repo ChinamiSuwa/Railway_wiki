@@ -66,7 +66,7 @@ EXTRA_CSS = """
 .yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:13px}
 .yard-table td:first-child{text-align:right}
 .yard-table td:last-child{text-align:left}
-.yard-table tr:not(.yard-dir):not(.yard-platrow) td:nth-child(2){border-bottom:1px solid var(--wp-border)}
+.yard-table tr:not(.yard-platrow) td{border-bottom:1px solid var(--wp-border)}
 .yard-table .yard-dir td{border:1px solid var(--wp-border)}
 .yard-inset{border-bottom:0}
 """
