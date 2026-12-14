@@ -57,19 +57,17 @@ EXTRA_CSS = """
 .ij-section .placeholder{visibility:hidden;}
 /* 站场示意图：正文 {{站场示意}} 处注入 tools/article_snippets/<id>.yard.html */
 .yard-table{width:600px;max-width:none;border-collapse:collapse;font-size:13px;margin:10px auto 16px}
-.yard-table td{border-bottom:1px solid var(--wp-border);padding:5px 8px;vertical-align:middle;text-align:center}
+.yard-table td{border:0;padding:5px 8px;vertical-align:middle;text-align:center}
 .yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
 .yard-no{width:88px;color:var(--wp-muted);white-space:nowrap}
 .yard-num{display:inline-block;width:1.2em;text-align:center}
 .yard-use{color:var(--wp-text)}
 .yard-platrow td{padding:6px 8px;vertical-align:middle;border:0}
 .yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:13px}
-.yard-table td:nth-child(3){border-left:1px solid var(--wp-border)}
 .yard-table td:first-child{text-align:right}
 .yard-table td:last-child{text-align:left}
-.yard-table tr:not(.yard-dir):not(.yard-platrow) td:first-child,
-.yard-table tr:not(.yard-dir):not(.yard-platrow) td:last-child{border-bottom:0}
-.yard-table .yard-platrow td:nth-child(3){border-left:0}
+.yard-table tr:not(.yard-dir):not(.yard-platrow) td:nth-child(2){border-bottom:1px solid var(--wp-border)}
+.yard-table .yard-dir td{border:1px solid var(--wp-border)}
 .yard-inset{border-bottom:0}
 """
 
