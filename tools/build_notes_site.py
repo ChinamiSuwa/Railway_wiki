@@ -57,9 +57,9 @@ EXTRA_CSS = """
 .ij-section .placeholder{visibility:hidden;}
 /* 站场示意图：正文 {{站场示意}} 处注入 tools/article_snippets/<id>.yard.html */
 .yard-wrap{width:600px;margin:10px auto 16px;border:0.5px solid #000;padding:10px}
-.yard-table{width:100%;max-width:none;border-collapse:collapse;font-size:13px;margin:0}
+.yard-table{width:100%;max-width:none;border-collapse:collapse;font-size:14px;margin:0}
 .yard-table td{border:0;padding:9px 8px;vertical-align:middle;text-align:center}
-.yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
+.yard-dir td{color:var(--wp-muted);font-size:14px;padding:7px 8px}
 .yard-house td{text-align:center}
 .yard-house td{position:relative}
 .yard-corner{position:absolute;left:8px;top:6px;font-size:13px;color:var(--wp-muted)}
@@ -70,7 +70,7 @@ EXTRA_CSS = """
 .yard-num{display:inline-block;width:1.2em;text-align:center}
 .yard-use{color:var(--wp-text)}
 .yard-platrow td{padding:6px 8px;vertical-align:middle;border:0}
-.yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:13px}
+.yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:14px}
 .yard-table td:first-child{text-align:right}
 .yard-table td:last-child{text-align:left}
 .yard-table tr.yard-house td{text-align:center}
