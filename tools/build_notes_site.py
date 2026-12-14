@@ -55,6 +55,14 @@ EXTRA_CSS = """
 .ij-section .ibadj-here .nm{font-size:16px;}
 .ij-section .ibadj-dir{font-size:12px;}
 .ij-section .placeholder{visibility:hidden;}
+/* 站场示意图：正文 {{站场示意}} 处注入 tools/article_snippets/<id>.yard.html */
+.yard-table{width:100%;max-width:720px;border-collapse:collapse;font-size:13px;margin:10px 0 16px}
+.yard-table td{border-bottom:1px solid var(--wp-border);padding:5px 8px;vertical-align:middle}
+.yard-dir td{color:var(--wp-muted);font-size:13px;padding:7px 8px}
+.yard-no{width:70px;color:var(--wp-muted);white-space:nowrap}
+.yard-use{color:var(--wp-text)}
+.yard-platrow td{padding:3px 8px 7px}
+.yard-platbox{border:2px solid var(--wp-text);min-height:30px;display:flex;align-items:center;justify-content:center;font-size:13px}
 """
 
 # 不发布到 HTML 的二级章节：内部考据临时区与参考文献列表。
@@ -214,10 +222,11 @@ def inline(text, targets):
     return text
 
 
-def body_html(body, targets):
+def body_html(body, targets, yard=""):
     """把笔记正文渲染为 HTML。
 
     独占一行的 `{{消歧义|文字}}`（或 `{{hatnote|文字}}`）渲染为消歧义提示栏，
+    独占一行的 `{{站场示意}}` 处注入调用方传入的站场示意图片段（yard），
     其余行沿用原有的标题／表格／列表／段落规则。
     """
     out, in_list = [], False
@@ -240,6 +249,11 @@ def body_html(body, targets):
             out.append('<div class="hatnote" role="note">' + ICON_DAB
                        + '<span class="hatnote-body">' + inline(note.group(1), targets)
                        + "</span></div>")
+        elif line == "{{站场示意}}":
+            close_list()
+            if yard:
+                # 片段自带 <tr> 行，不能被下方的 wikitable 包装正则吞进去，先放占位符。
+                out.append("@@YARD@@")
         elif line.startswith("## "):
             close_list()
             heading = line[3:]
@@ -264,7 +278,8 @@ def body_html(body, targets):
             out.append("<p>" + inline(line, targets) + "</p>")
     close_list()
     html = "\n".join(out)
-    return re.sub(r"(<tr>.*?</tr>\n)+", lambda m: '<table class="wikitable">' + m.group(0) + "</table>", html, flags=re.S)
+    html = re.sub(r"(<tr>.*?</tr>\n)+", lambda m: '<table class="wikitable">' + m.group(0) + "</table>", html, flags=re.S)
+    return html.replace("@@YARD@@", yard) if yard else html
 
 
 def shell(title, here, inner, counts, source, page_kind="article", infobox=""):
@@ -451,7 +466,9 @@ def page_inner(title, meta, body, here, targets, related):
     rel = ("<h2>相关条目</h2><ul>" + "".join(
         f'<li><a href="{escape(targets[t])}">{escape(t)}</a></li>' for t in related if t in targets) + "</ul>") if related else ""
     # 可选：车站正文按 id 注入片段（如「接入线路」示意），插到「历史」一节之前。
-    article_inner = body_html(body, targets)
+    yard_path = ROOT / "tools" / "article_snippets" / (str(meta["id"]) + ".yard.html")
+    yard = yard_path.read_text(encoding="utf-8") if yard_path.is_file() else ""
+    article_inner = body_html(body, targets, yard)
     if kind == "disambiguation":
         # 消歧义页不配信息框，只发布正文清单、页脚提示与分类。
         return (
