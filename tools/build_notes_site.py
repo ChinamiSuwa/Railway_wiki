@@ -67,6 +67,8 @@ EXTRA_CSS = """
 .yard-table td:nth-child(3){border-left:1px solid var(--wp-border)}
 .yard-table td:first-child{text-align:right}
 .yard-table td:last-child{text-align:left}
+.yard-table tr:not(.yard-dir):not(.yard-platrow) td:first-child,
+.yard-table tr:not(.yard-dir):not(.yard-platrow) td:last-child{border-bottom:0}
 .yard-table .yard-platrow td:nth-child(3){border-left:0}
 .yard-inset{border-bottom:0}
 """
