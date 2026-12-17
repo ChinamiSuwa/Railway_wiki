@@ -55,6 +55,29 @@ EXTRA_CSS = """
 .ij-section .ibadj-here .nm{font-size:16px;}
 .ij-section .ibadj-dir{font-size:12px;}
 .ij-section .placeholder{visibility:hidden;}
+/* 站场示意图：正文 {{站场示意}} 处注入 tools/article_snippets/<id>.yard.html */
+.yard-wrap{width:600px;margin:10px auto 16px;border:0.5px solid #000;padding:10px}
+.yard-table{width:100%;max-width:none;border-collapse:collapse;font-size:14px;margin:0}
+.yard-table td{border:0;padding:9px 8px;vertical-align:middle;text-align:center}
+.yard-dir td{color:var(--wp-muted);font-size:14px;padding:7px 8px}
+.yard-house td{text-align:center}
+.yard-house td{position:relative}
+.yard-corner{position:absolute;left:8px;top:6px;font-size:13px;color:var(--wp-muted)}
+.yard-house strong{font-size:20px;color:var(--wp-text)}
+.yard-house-box{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
+.yard-area{font-size:15px;color:var(--wp-text)}
+.yard-no{width:88px;color:var(--wp-muted);white-space:nowrap}
+.yard-num{display:inline-block;width:1.2em;text-align:center}
+.yard-use{color:var(--wp-text)}
+.yard-platrow td{padding:6px 8px;vertical-align:middle;border:0}
+.yard-platbox{border:2px solid var(--wp-text);height:34px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.yard-table td:first-child{text-align:right}
+.yard-table td:last-child{text-align:left}
+.yard-table tr.yard-house td{text-align:center}
+.yard-table tr:not(.yard-platrow) td{border-bottom:1px solid var(--wp-border)}
+.yard-table tr:nth-child(2) td{border-top:1px solid var(--wp-border)}
+.yard-table .yard-dir td{border:1px solid var(--wp-border)}
+.yard-inset{border-bottom:0}
 """
 
 # 不发布到 HTML 的二级章节：内部考据临时区与参考文献列表。
@@ -142,10 +165,17 @@ ICON_LICENSE = (_SVG_OPEN + '<circle cx="12" cy="12" r="9"/>'
 
 # 消歧义提示栏图标：本地手绘的弯曲箭号（形制参照维基百科提示栏箭号），
 # 不取自任何图标库，无外部出处；如需换用有出处的图标，替换此处的 path 即可。
-ICON_DAB = ('<svg class="hatnote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-            'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-            '<path d="M4 20c0-8.5 5-13 14-13"/>'
-            '<path d="m13 3 5 4-5 4"/></svg>')
+# 几何路径逐字取自 Wikimedia Commons 的 File:Disambig.svg（公有领域，作者 Stephan Baum；
+# https://commons.wikimedia.org/wiki/File:Disambig.svg ，原文件 230×183，蓝红双色）。
+# 此处只把填充与描边改为 currentColor，使其随深浅主题变色，路径数据未改。
+ICON_DAB = ('<svg class="hatnote-icon" viewBox="0 0 230 183" aria-hidden="true">'
+            '<g fill="currentColor">'
+            '<rect x="17" y="78" width="165" height="34"/>'
+            '<path d="M 59 95 A 27 27 0 1 1 5,95 A 27 27 0 1 1 59 95 z"/>'
+            '<path d="M 181,53 L 225,29 L 181,5 L 181,53 z"/></g>'
+            '<g fill="none" stroke="currentColor" stroke-width="34">'
+            '<path d="M 17,95 C 140,95 42,161 182,161"/>'
+            '<path d="M 182,29 C 42,29 140,95 17,95"/></g></svg>')
 
 # 消歧义页页脚固定提示，措辞同维基百科消歧义模板。
 DAB_FOOTER = ('<div class="hatnote hatnote-dab" role="note">' + ICON_DAB
@@ -207,10 +237,11 @@ def inline(text, targets):
     return text
 
 
-def body_html(body, targets):
+def body_html(body, targets, yard=""):
     """把笔记正文渲染为 HTML。
 
     独占一行的 `{{消歧义|文字}}`（或 `{{hatnote|文字}}`）渲染为消歧义提示栏，
+    独占一行的 `{{站场示意}}` 处注入调用方传入的站场示意图片段（yard），
     其余行沿用原有的标题／表格／列表／段落规则。
     """
     out, in_list = [], False
@@ -233,6 +264,11 @@ def body_html(body, targets):
             out.append('<div class="hatnote" role="note">' + ICON_DAB
                        + '<span class="hatnote-body">' + inline(note.group(1), targets)
                        + "</span></div>")
+        elif line == "{{站场示意}}":
+            close_list()
+            if yard:
+                # 片段自带 <tr> 行，不能被下方的 wikitable 包装正则吞进去，先放占位符。
+                out.append("@@YARD@@")
         elif line.startswith("## "):
             close_list()
             heading = line[3:]
@@ -257,7 +293,8 @@ def body_html(body, targets):
             out.append("<p>" + inline(line, targets) + "</p>")
     close_list()
     html = "\n".join(out)
-    return re.sub(r"(<tr>.*?</tr>\n)+", lambda m: '<table class="wikitable">' + m.group(0) + "</table>", html, flags=re.S)
+    html = re.sub(r"(<tr>.*?</tr>\n)+", lambda m: '<table class="wikitable">' + m.group(0) + "</table>", html, flags=re.S)
+    return html.replace("@@YARD@@", yard) if yard else html
 
 
 def shell(title, here, inner, counts, source, page_kind="article", infobox=""):
@@ -444,7 +481,9 @@ def page_inner(title, meta, body, here, targets, related):
     rel = ("<h2>相关条目</h2><ul>" + "".join(
         f'<li><a href="{escape(targets[t])}">{escape(t)}</a></li>' for t in related if t in targets) + "</ul>") if related else ""
     # 可选：车站正文按 id 注入片段（如「接入线路」示意），插到「历史」一节之前。
-    article_inner = body_html(body, targets)
+    yard_path = ROOT / "tools" / "article_snippets" / (str(meta["id"]) + ".yard.html")
+    yard = yard_path.read_text(encoding="utf-8") if yard_path.is_file() else ""
+    article_inner = body_html(body, targets, yard)
     if kind == "disambiguation":
         # 消歧义页不配信息框，只发布正文清单、页脚提示与分类。
         return (
@@ -459,7 +498,19 @@ def page_inner(title, meta, body, here, targets, related):
         if snippet.is_file():
             frag = snippet.read_text(encoding="utf-8")
             marker = '<h2 id="历史">历史</h2>'
-            article_inner = article_inner.replace(marker, frag + marker, 1) if marker in article_inner else frag + article_inner
+            if marker in article_inner:
+                article_inner = article_inner.replace(marker, frag + marker, 1)
+            elif '<h2 id="接入线路">接入线路</h2>' in article_inner:
+                # 无「历史」节时，片段放在「接入线路」一节的末尾（下一个二级标题之前）。
+                head = '<h2 id="接入线路">接入线路</h2>'
+                pos = article_inner.index(head) + len(head)
+                nxt = article_inner.find('<h2 ', pos)
+                if nxt < 0:
+                    article_inner = article_inner + frag
+                else:
+                    article_inner = article_inner[:nxt] + frag + article_inner[nxt:]
+            else:
+                article_inner = frag + article_inner
     return (
         '<div class="mw-title-row">'
         f'<h1 class="firstHeading" id="firstHeading">{escape(title)}</h1>'

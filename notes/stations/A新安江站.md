@@ -3,7 +3,7 @@ type: station
 id: 33344
 name: ^新安江
 telecode: ^XGH
-pinyin_abbr: 
+pinyin_abbr: xaj
 station_grade: 三等
 status: 已关闭
 build_year: 1957

@@ -3,7 +3,7 @@ type: station
 id: 48038
 name: ^师庄
 telecode: ^SNM
-pinyin_abbr: 
+pinyin_abbr: szh
 station_grade: 五等
 status: 已关闭
 build_year: 1970

@@ -3,7 +3,7 @@ type: station
 id: 52280
 name: ^上园
 telecode: ^SUD
-pinyin_abbr: sy
+pinyin_abbr: syu
 station_grade: 四等
 status: 已关闭
 build_year: 1924

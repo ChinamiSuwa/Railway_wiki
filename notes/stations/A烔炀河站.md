@@ -3,7 +3,7 @@ type: station
 id: 19487
 name: ^烔炀河
 telecode: ^THH
-pinyin_abbr: tyh
+pinyin_abbr: jyh
 station_grade: 四等
 status: 已关闭
 build_year: 1934

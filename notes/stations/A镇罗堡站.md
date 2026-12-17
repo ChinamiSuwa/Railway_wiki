@@ -3,7 +3,7 @@ type: station
 id: 14927
 name: ^镇罗堡
 telecode: ^ZLJ
-pinyin_abbr: zlb
+pinyin_abbr: zlp
 station_grade: 五等
 status: 已关闭
 build_year: 1958

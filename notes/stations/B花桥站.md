@@ -3,7 +3,7 @@ type: station
 id: 66337
 name: *花桥
 telecode: *VQH
-pinyin_abbr: hq
+pinyin_abbr: hqi
 station_grade: 三等
 status: 未开业
 build_year: 2010

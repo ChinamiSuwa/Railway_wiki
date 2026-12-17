@@ -3,7 +3,7 @@ type: station
 id: 13228
 name: ^福巨
 telecode: ^FJC
-pinyin_abbr: 
+pinyin_abbr: fju
 station_grade: 五等
 status: 已关闭
 build_year: 1995

@@ -3,7 +3,7 @@ type: station
 id: 52394
 name: ^四道沟
 telecode: ^SDD
-pinyin_abbr: 
+pinyin_abbr: sdg
 station_grade: 五等
 status: 已关闭
 build_year: 1935

@@ -3,7 +3,7 @@ type: station
 id: 16806
 name: *江浦
 telecode: *PKH
-pinyin_abbr: 
+pinyin_abbr: pko
 station_grade: NULL
 status: 未开业
 build_year: NULL

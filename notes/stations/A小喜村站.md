@@ -3,7 +3,7 @@ type: station
 id: 50456
 name: ^小喜村
 telecode: ^XCM
-pinyin_abbr: 
+pinyin_abbr: xxc
 station_grade: 四等
 status: 已关闭
 build_year: 1910

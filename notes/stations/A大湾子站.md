@@ -3,7 +3,7 @@ type: station
 id: 48041
 name: ^大湾子
 telecode: ^DFM
-pinyin_abbr: 
+pinyin_abbr: dwz
 station_grade: 四等
 status: 已关闭
 build_year: 1970

@@ -3,7 +3,7 @@ type: station
 id: 53339
 name: ^北湖
 telecode: ^BUD
-pinyin_abbr: NULL
+pinyin_abbr: bhu
 station_grade: NULL
 status: 已关闭
 build_year: NULL

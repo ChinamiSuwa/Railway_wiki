@@ -3,7 +3,7 @@ type: station
 id: 65933
 name: *翠亨
 telecode: *IHQ
-pinyin_abbr: ch
+pinyin_abbr: che
 station_grade: NULL
 status: 建设中
 build_year: 2024

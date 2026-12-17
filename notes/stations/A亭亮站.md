@@ -3,7 +3,7 @@ type: station
 id: 36551
 name: ^亭亮
 telecode: ^TIZ
-pinyin_abbr: tl
+pinyin_abbr: tli
 station_grade: 四等
 status: 已关闭
 build_year: 1952

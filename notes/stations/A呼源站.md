@@ -3,7 +3,7 @@ type: station
 id: 59267
 name: ^呼源
 telecode: ^VYX
-pinyin_abbr: 
+pinyin_abbr: hyu
 station_grade: 四等
 status: 已关闭
 build_year: 1970

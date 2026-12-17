@@ -3,7 +3,7 @@ type: station
 id: 50930
 name: ^石窝铺
 telecode: ^SWM
-pinyin_abbr: NULL
+pinyin_abbr: swp
 station_grade: NULL
 status: 已关闭
 build_year: NULL

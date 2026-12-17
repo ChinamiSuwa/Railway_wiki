@@ -3,7 +3,7 @@ type: station
 id: 18056
 name: *城阳
 telecode: *CEK
-pinyin_abbr: cy
+pinyin_abbr: cya
 station_grade: 三等
 status: 建设中
 build_year: 1901

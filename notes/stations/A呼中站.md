@@ -3,7 +3,7 @@ type: station
 id: 59288
 name: ^呼中
 telecode: ^VZX
-pinyin_abbr: 
+pinyin_abbr: hzh
 station_grade: 四等
 status: 已关闭
 build_year: 1970

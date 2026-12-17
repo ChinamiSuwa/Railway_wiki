@@ -3,7 +3,7 @@ type: station
 id: 48035
 name: ^新江
 telecode: ^XJM
-pinyin_abbr: 
+pinyin_abbr: xji
 station_grade: 四等
 status: 已关闭
 build_year: 1970

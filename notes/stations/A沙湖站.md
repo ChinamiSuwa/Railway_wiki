@@ -3,7 +3,7 @@ type: station
 id: 21911
 name: ^沙湖
 telecode: ^OHJ
-pinyin_abbr: sh
+pinyin_abbr: shu
 station_grade: 五等
 status: 已关闭
 build_year: 1959

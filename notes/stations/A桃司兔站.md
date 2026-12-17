@@ -3,7 +3,7 @@ type: station
 id: 14705
 name: ^桃司兔
 telecode: ^TTC
-pinyin_abbr: 
+pinyin_abbr: tst
 station_grade: 四等
 status: 已关闭
 build_year: 1958

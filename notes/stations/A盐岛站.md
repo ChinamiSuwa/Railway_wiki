@@ -3,7 +3,7 @@ type: station
 id: 53585
 name: ^盐岛
 telecode: ^YNT
-pinyin_abbr: 
+pinyin_abbr: yda
 station_grade: 五等
 status: 已关闭
 build_year: 1911

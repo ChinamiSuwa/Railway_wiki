@@ -3,7 +3,7 @@ type: station
 id: 19126
 name: *南通东
 telecode: *NWH
-pinyin_abbr: 
+pinyin_abbr: ntd
 station_grade: 四等
 status: 建设中
 build_year: 2008

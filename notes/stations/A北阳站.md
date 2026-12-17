@@ -3,7 +3,7 @@ type: station
 id: 28001
 name: ^北阳
 telecode: ^BOV
-pinyin_abbr: NULL
+pinyin_abbr: bya
 station_grade: NULL
 status: 已关闭
 build_year: NULL

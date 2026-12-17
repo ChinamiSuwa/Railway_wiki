@@ -3,7 +3,7 @@ type: station
 id: 58352
 name: ^金林
 telecode: ^JNX
-pinyin_abbr: 
+pinyin_abbr: jli
 station_grade: 四等
 status: 已关闭
 build_year: 1959
